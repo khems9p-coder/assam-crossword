@@ -129,7 +129,7 @@ void main() {
     await goBack(tester);
 
     await openMenu(tester, 'About Us');
-    expect(find.text('Version 1.0.0'), findsOneWidget);
+    expect(find.text('Version 1.0.1'), findsOneWidget);
     await goBack(tester);
 
     expect(find.text('Guest Player'), findsOneWidget);

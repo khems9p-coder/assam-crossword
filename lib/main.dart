@@ -17,6 +17,7 @@ import 'services/feedback_service.dart';
 import 'services/local_store.dart';
 import 'services/sound_service.dart';
 import 'services/startup.dart';
+import 'services/support_service.dart';
 import 'theme/app_theme.dart';
 import 'utils/app_routes.dart';
 import 'utils/constants.dart';
@@ -82,6 +83,9 @@ Future<void> _loadInBackground() async {
   } catch (error) {
     debugPrint('Firebase not available: $error');
   }
+
+  // Confirms any support payments with Google Play (Android only).
+  SupportService.instance.start();
 }
 
 /// The colour theme the screens were last painted with.

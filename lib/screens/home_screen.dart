@@ -39,6 +39,11 @@ class HomeScreen extends StatelessWidget {
     _MenuItem('Settings', Icons.settings_rounded, AppRoutes.settings),
     _MenuItem('Feedback', Icons.feedback_rounded, AppRoutes.feedback),
     _MenuItem('About Us', Icons.info_rounded, AppRoutes.about),
+    _MenuItem(
+      'Support the developer',
+      Icons.favorite_rounded,
+      AppRoutes.support,
+    ),
   ];
 
   void _open(BuildContext context, _MenuItem item) {

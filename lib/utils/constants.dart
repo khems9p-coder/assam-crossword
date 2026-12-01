@@ -2,7 +2,7 @@ class AppConstants {
   AppConstants._();
 
   static const String appName = 'Assam Crossword';
-  static const String appVersion = '1.0.0';
+  static const String appVersion = '1.0.1';
   static const String tagline =
       'Learn words. Explore Assam. Sharpen your mind.';
   static const String appDescription =

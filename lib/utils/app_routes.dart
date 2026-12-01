@@ -19,6 +19,7 @@ import '../screens/profile_screen.dart';
 import '../screens/progress_screen.dart';
 import '../screens/register_screen.dart';
 import '../screens/settings_screen.dart';
+import '../screens/support_screen.dart';
 
 class AppRoutes {
   AppRoutes._();
@@ -44,6 +45,7 @@ class AppRoutes {
   static const String editProfile = '/edit-profile';
   static const String changePassword = '/change-password';
   static const String deleteAccount = '/delete-account';
+  static const String support = '/support';
 
   static final Map<String, WidgetBuilder> routes = {
     home: (_) => const HomeScreen(),
@@ -59,6 +61,7 @@ class AppRoutes {
     settings: (_) => const SettingsScreen(),
     feedback: (_) => const FeedbackScreen(),
     about: (_) => const AboutScreen(),
+    support: (_) => const SupportScreen(),
     privacy: (_) => const LegalScreen(doc: LegalDoc.privacy),
     terms: (_) => const LegalScreen(doc: LegalDoc.terms),
     login: (_) => const LoginScreen(),
