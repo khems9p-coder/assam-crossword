@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 40
     env:
       # 'true' once the upload key has been added in Settings > Secrets.
-      HAS_UPLOAD_KEY: ${{ secrets.KEYSTORE_BASE64 != '' }}
+      HAS_UPLOAD_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,7 +36,7 @@ jobs:
       - name: Set up the upload key
         if: env.HAS_UPLOAD_KEY == 'true'
         env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
